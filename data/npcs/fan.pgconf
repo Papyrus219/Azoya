@@ -83,7 +83,7 @@ $W2 find$ ~11~
 [14: 2] Czy... ~15~
 [15: 1]  Widziałeś co jest w walizce...? ~16~
 %1%
-[16: 1] Kiwasz głąwą na tak. ~17~
+[16: 1] Kiwasz głową na tak. ~17~
 %2%
 [17: 5] I widziałeś też... "Ten" komiks...? ~18~
 %1%
@@ -92,7 +92,7 @@ $W2 find$ ~11~
 [19: 3] A! T-TO NIE JEST TO O CZYM MYŚLISZ!! PRZYSIĘGAM!!! ~20~
 [20: 3] Ja poprostu bardzo lubię tą serię!! Jest to klasyka literatury!! Każdy zna "Kury vs Kombajny" co nie!? ~21~
 [21: 4] Ma przecież świetną adaptacje anime! I nawet zapowiedzieli film live-action gdzie Jason Momoa będzie grał Andersena!!! ~22~
-[22: 4] Jako prawdziwa fanka postaci Andersena muszę jednak przyznać że jest to całkiem słaby wybór na rolę- wsęsie- ~23~
+[22: 4] Jako prawdziwa fanka postaci Andersena muszę jednak przyznać że jest to całkiem słaby wybór na rolę- w sensie- ~23~
 [23: 3] Ten komiks! Ja po prostu zobaczyłam ten doujinshi i musiałam go kupić aby dodać go do mojej kolekcji! Nic więcej, przysięgam!! A- ~24~
 %1%
 [24: 3] Odchodzisz zanim zacznie dalej się rozkręcać ~25 &1~
